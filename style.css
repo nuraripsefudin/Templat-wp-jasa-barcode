@@ -1,0 +1,100 @@
+/*
+Theme Name: Jasa Barcode Pertamina
+Theme URI: https://jasabarcodepertamina.web.id
+Author: Jasa Barcode Pertamina
+Author URI: https://jasabarcodepertamina.web.id
+Description: Tema landing page WordPress hasil kloning struktur dari situs Jasa Barcode Pertamina (jasa pendaftaran QR Code Subsidi Tepat MyPertamina). Menyertakan hero, layanan, harga, langkah pendaftaran, video, FAQ, testimoni, tombol WhatsApp mengambang, dan drawer menu mobile.
+Version: 1.0.0
+Requires at least: 5.9
+Tested up to: 6.6
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: jasa-barcode-pertamina
+Tags: landing-page, business, one-page, custom-logo, custom-menu, translation-ready
+*/
+
+/*
+ * The compiled stylesheet cloned from the reference site is enqueued from
+ * functions.php as "jbp-main" (assets/css/main.css). This file only holds the
+ * WordPress specific adjustments so it can stay small and easy to maintain.
+ */
+
+/* Keep the sticky header below the WordPress admin bar. */
+body.admin-bar header.sticky {
+	top: 32px;
+}
+
+@media screen and (max-width: 782px) {
+	body.admin-bar header.sticky {
+		top: 46px;
+	}
+}
+
+/* Basic typography for pages / posts rendered through the templates. */
+.jbp-content {
+	max-width: 48rem;
+	margin-inline: auto;
+	padding: 4rem 1rem 5rem;
+	color: #475569;
+	font-size: 1.0625rem;
+	line-height: 1.85;
+}
+
+.jbp-content > * + * {
+	margin-top: 1.25rem;
+}
+
+.jbp-content h1,
+.jbp-content h2,
+.jbp-content h3 {
+	color: #0f172a;
+	font-weight: 600;
+	line-height: 1.25;
+	margin-top: 2rem;
+}
+
+.jbp-content h1 { font-size: clamp(2rem, 6vw, 3rem); }
+.jbp-content h2 { font-size: clamp(1.6rem, 4vw, 2.25rem); }
+.jbp-content h3 { font-size: 1.35rem; }
+
+.jbp-content a {
+	color: #d71920;
+	font-weight: 600;
+	text-decoration: underline;
+}
+
+.jbp-content ul,
+.jbp-content ol {
+	padding-left: 1.5rem;
+}
+
+.jbp-content ul { list-style: disc; }
+.jbp-content ol { list-style: decimal; }
+
+.jbp-content img {
+	border-radius: 1rem;
+	height: auto;
+	max-width: 100%;
+}
+
+.jbp-content blockquote {
+	border-left: 4px solid #d71920;
+	padding-left: 1rem;
+	color: #334155;
+	font-style: italic;
+}
+
+/* Screen-reader helper. */
+.screen-reader-text {
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute !important;
+	width: 1px;
+	word-wrap: normal !important;
+}
